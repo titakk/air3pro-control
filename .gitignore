@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Generated tray icon
+tray_icon.ico
+
+# Android build artifacts & local signing key
+android/build/
+android/debug.keystore
+android/*.apk
+android/*.idsig
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

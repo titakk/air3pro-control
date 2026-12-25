@@ -1,0 +1,57 @@
+"""Zero-dependency Windows Python SDK for vivo TWS earbuds (verified on vivo TWS Air3 Pro)."""
+
+from .client import VivoTwsClient
+from .protocol import (
+    VIVO_GAIA_UUID,
+    AncLevel,
+    BatteryState,
+    DeviceInfo,
+    DeviceStatus,
+    DoubleTapAction,
+    EqPreset,
+    Frame,
+    FrameDecoder,
+    GestureConfig,
+    LongPressCycle,
+    MultiConnectDevice,
+    MultiConnectState,
+    NoiseMode,
+    NoiseState,
+    SpatialAudioState,
+    TouchButtonFunc,
+    WearState,
+)
+from .transport_win import (
+    PairedBluetoothDevice,
+    WinRfcommTransport,
+    discover_vivo_devices,
+    get_local_bluetooth_mac,
+    list_paired_devices,
+)
+
+__all__ = [
+    "VIVO_GAIA_UUID",
+    "AncLevel",
+    "BatteryState",
+    "DeviceInfo",
+    "DeviceStatus",
+    "DoubleTapAction",
+    "EqPreset",
+    "Frame",
+    "FrameDecoder",
+    "GestureConfig",
+    "LongPressCycle",
+    "MultiConnectDevice",
+    "MultiConnectState",
+    "NoiseMode",
+    "NoiseState",
+    "PairedBluetoothDevice",
+    "SpatialAudioState",
+    "TouchButtonFunc",
+    "VivoTwsClient",
+    "WearState",
+    "WinRfcommTransport",
+    "discover_vivo_devices",
+    "get_local_bluetooth_mac",
+    "list_paired_devices",
+]
